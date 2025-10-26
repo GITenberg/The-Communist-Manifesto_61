@@ -9,7 +9,7 @@ The Communist Manifesto
     | Communism
     | Socialism
 
-:Book id: 61
+:id: 61
 
 This is a git repository of the source files for the book The Communist Manifesto by Marx, Karl, 1818-1883 Engels, Friedrich, 1820-1895. This book is in the Public Domain, see the LICENSE file for details.
 
@@ -27,7 +27,7 @@ The main source file for this book will be a file with the name `61` with a file
 Every repository in GITenberg contains a number of standard files, including a license text, a metadata file, and this readme file.
 
 
-About Project Gutenberg
+Project Gutenberg
 =======================
 Project Gutenberg is a project to collect and archive public domain texts and is the source of this book. Find out more at their website_.
 
